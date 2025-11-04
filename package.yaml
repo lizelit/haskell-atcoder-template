@@ -1,0 +1,84 @@
+# package.yaml
+name: atcoder-haskell
+version: 0.1.0.0
+
+ghc-options:
+  - -O2
+  - -Wall
+
+dependencies:
+  - base >= 4.7 && < 5
+  - bytestring
+  - vector
+  - array
+  - containers
+
+library:
+  source-dirs: src
+  exposed-modules:
+    - AtCoder.IO
+    - AtCoder.Util
+    - AtCoder.UnionFind
+    - AtCoder.DP
+    - AtCoder.Graph
+
+executables:
+  a:
+    main: a.hs
+    source-dirs: problems
+    dependencies:
+      - atcoder-haskell
+    ghc-options:
+      - -threaded
+      - -rtsopts
+      - -with-rtsopts=-N
+
+  b:
+    main: b.hs
+    source-dirs: problems
+    dependencies:
+      - atcoder-haskell
+    ghc-options:
+      - -threaded
+      - -rtsopts
+      - -with-rtsopts=-N
+
+  c:
+    main: c.hs
+    source-dirs: problems
+    dependencies:
+      - atcoder-haskell
+    ghc-options:
+      - -threaded
+      - -rtsopts
+      - -with-rtsopts=-N
+
+  d:
+    main: d.hs
+    source-dirs: problems
+    dependencies:
+      - atcoder-haskell
+    ghc-options:
+      - -threaded
+      - -rtsopts
+      - -with-rtsopts=-N
+
+  e:
+    main: e.hs
+    source-dirs: problems
+    dependencies:
+      - atcoder-haskell
+    ghc-options:
+      - -threaded
+      - -rtsopts
+      - -with-rtsopts=-N
+
+  f:
+    main: f.hs
+    source-dirs: problems
+    dependencies:
+      - atcoder-haskell
+    ghc-options:
+      - -threaded
+      - -rtsopts
+      - -with-rtsopts=-N
